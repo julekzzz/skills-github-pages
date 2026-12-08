@@ -1,3 +1,4 @@
 ---
-title: Welcome to my blog!
+title: siemanko witam w mojej kuchni!
 ---
+blalbalbalbblablala
